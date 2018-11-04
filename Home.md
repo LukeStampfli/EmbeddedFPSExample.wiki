@@ -1,1 +1,2 @@
-Welcome to the EmbeddedFPSExample wiki!
+Welcome to the EmbeddedFPSExample tutorial!
+This tutorial teaches how to create an authorative multiplayer first person shooter game with Unity and [Darkrift 2](https://darkriftnetworking.com/DarkRift2).
