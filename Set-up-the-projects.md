@@ -12,6 +12,9 @@
 Repeat the setup from the client but name the project something like EmbeddedFPSServer
 
 ## Creating a folder Junction to share scripts
+```diff
+- I usually use a shared .dll file in a seperate project and not folder junction. both are viable options
+```
 Some scripts will be used by the client and the server, having a way to synchronize them saves time. There are many good ways to do that. For the sake of simplicity we will use a folder junction. A folder junction synchronizes all files inside a folder to another folder. 
 - Create a "shared" folder inside the Scripts folder of the client and the server project.
 
